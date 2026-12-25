@@ -1,37 +1,38 @@
-```text
-PowerShell 7.6.3
+<div align="center">
 
-Hey, shamaiem
+<img src="./terminal.svg" alt="Shamaiem Shabbir, Software Engineering student at NUST. Focus: Explainable AI, LLM applications and full-stack development. Open to full-time roles in software engineering, AI/ML and full-stack, and to research collaborations in explainable AI." width="100%"/>
 
-┌────────────────────────────── Profile ───────────────────────────────┐
-│ Role           Software Engineering student @ NUST (2023 – 2027)
-│ Focus          Explainable AI · LLM applications · full-stack
-│ Open to        Full-time · Software Engineering, AI/ML, Full-Stack
-│                Research collaborations · Explainable AI
-└──────────────────────────────────────────────────────────────────────┘
+<br/>
 
-┌───────────────────────────── Experience ─────────────────────────────┐
-│ 2026           AI & Automation Intern · Matrix AE
-│ 2026           Full-Stack Engineering Intern · PulseQ
-│ 2025           Research Intern, Explainable AI · DSML Lab, NUST
-│ 2025           AI Fellow · Buildables, Bytewise Ltd.
-└──────────────────────────────────────────────────────────────────────┘
+<a href="https://shamaiem.netlify.app"><img src="https://img.shields.io/badge/portfolio-ffb3c1?style=for-the-badge"/></a>
+<a href="https://www.linkedin.com/in/shamaiem-shabbir-43604b311"><img src="https://img.shields.io/badge/linkedin-ffcf9e?style=for-the-badge"/></a>
+<a href="mailto:shamaiemshabbir2@gmail.com"><img src="https://img.shields.io/badge/email-a7d8cb?style=for-the-badge"/></a>
 
-┌───────────────────────────── Tech stack ─────────────────────────────┐
-│ Languages      Python · TypeScript · JavaScript · C++ · SQL
-│ ML / DL        PyTorch · TensorFlow · scikit-learn · Hugging Face
-│ Data           NumPy · Pandas
-│ GenAI / LLMs   LangChain · LangGraph · OpenAI API · RAG
-│ Backend        Node.js · Express · Flask · REST · WebSockets · JWT
-│ Frontend       React · HTML · CSS
-│ Databases      PostgreSQL · MongoDB · MySQL · SQLite
-│ Cloud & DevOps Google Cloud · Docker · Vercel · Git
-│ Testing        Postman · Apache JMeter (load testing)
-└──────────────────────────────────────────────────────────────────────┘
+<br/><br/>
 
-PS C:\Users\shamaiem> _
-```
+[RapidResQ](https://github.com/shamaiem10/RapidResq) &nbsp;·&nbsp;
+[Localyse](https://github.com/Kiranwaqar/Localyse) &nbsp;·&nbsp;
+[Vytal](https://github.com/shamaiem10/Vytal) &nbsp;·&nbsp;
+[AgentFlow](https://github.com/shamaiem10/AgentFlow) &nbsp;·&nbsp;
+[Auri](https://github.com/shamaiem10/Auri)
 
-[Portfolio](https://shamaiem.netlify.app) · [LinkedIn](https://www.linkedin.com/in/shamaiem-shabbir-43604b311) · [Email](mailto:shamaiemshabbir2@gmail.com)
+</div>
 
-**Projects:** [RapidResQ](https://github.com/shamaiem10/RapidResq) · [Localyse](https://github.com/Kiranwaqar/Localyse) · [Vytal](https://github.com/shamaiem10/Vytal) · [AgentFlow](https://github.com/shamaiem10/AgentFlow) · [Auri](https://github.com/shamaiem10/Auri)
+<details>
+<summary><b>Technical skills (text version)</b></summary>
+
+<br/>
+
+| | |
+|:--|:--|
+| **Languages** | Python, TypeScript, JavaScript, C++, SQL |
+| **ML / Deep learning** | PyTorch, TensorFlow, scikit-learn, Hugging Face |
+| **Data** | NumPy, Pandas |
+| **GenAI / LLMs** | LangChain, LangGraph, OpenAI API, RAG |
+| **Backend** | Node.js, Express, Flask, REST APIs, WebSockets, JWT |
+| **Frontend** | React, HTML, CSS |
+| **Databases** | PostgreSQL, MongoDB, MySQL, SQLite |
+| **Cloud & DevOps** | Google Cloud, Docker, Vercel, Git |
+| **Testing** | Postman, Apache JMeter (load testing) |
+
+</details>
