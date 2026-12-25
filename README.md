@@ -2,7 +2,6 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=700&size=17&duration=3000&pause=1000&color=c084fc&center=true&vCenter=true&width=560&lines=software+engineering+student+%40+nust;first+author+%40+AI2ML+2026;where+web+meets+ai;open+to+research+and+engineering+roles" />
 
 <br/>
 
@@ -28,7 +27,7 @@ open to **research collaborations** and **full-time roles** in software engineer
 
 | | |
 |:--|:--|
-| **research** | first author, *CONCORD-XAI*, accepted at AI2ML 2026 (IEEE technically sponsored) |
+| **research** | *CONCORD-XAI*, accepted at AI2ML 2026 (IEEE technically sponsored) |
 | **startup** | 1st of 48 teams at NIC League of Launchers (national) for our fyp *Bloom* |
 | **education** | B.E. Software Engineering, NUST, 2023 – 2027 |
 
